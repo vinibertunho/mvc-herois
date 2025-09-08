@@ -1,0 +1,22 @@
+{
+  "name": "herois",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "MVC",
+    "BACK-END"
+  ],
+  "author": "VINICIUS",
+  "license": "MIT",
+  "description": "AULA DE MVC COM TEMA DE HEROIS",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
