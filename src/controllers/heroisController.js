@@ -1,5 +1,5 @@
-import dados from "../models/data.js";
-const { herois } = dados;
+import data from "../models/data.js";
+const { herois } = data;
 
 // GET /herois - Listar heróis com filtros
 const getAllHerois = (req, res) => {
